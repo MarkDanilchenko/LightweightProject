@@ -285,7 +285,7 @@ Access the AdminJS panel for database management (if configured):
 - `npm run typeorm:generate` - Generate migration from entity changes
 - `npm run typeorm:show` - Show all migrations
 
-### Agentic Workflow
+## Agentic Workflow
 
 This repository includes standardized instructions and skills for AI coding assistants (Cursor, Windsurf, Claude Code, GitHub Copilot, Codex, etc.) so generated code follow project conventions.
 
@@ -293,12 +293,6 @@ This repository includes standardized instructions and skills for AI coding assi
 - **`CLAUDE.md` & `.github/copilot-instructions.md`** — Tool-specific bridges referencing `AGENTS.md`.
 - **`.agents/rules/*.md`** — Scoped domain rules.
 - **`.agents/skills/*.md`** — Reusable skills.
-
-### Using & Maintaining Rules
-
-1. AI tools automatically pick up `AGENTS.md` (or tool bridges) when working in the repository.
-2. Before finishing any task or opening a PR, instruct your agent to run the **`verify-and-review`** skill.
-3. Whenever you update `package.json` scripts, directory structure, or core architectural patterns, update `AGENTS.md` and the corresponding `.agents/rules/*.md` in the same PR.
 
 ---
 
